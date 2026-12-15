@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://api.web3forms.com https://formspree.io; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com https://formspree.io;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Claros Design – Grafický design, samolepky, tiskoviny a gravírování</title>
+  <meta name="description" content="Portfolio a zakázková tvorba Claros Design. Grafické návrhy, samolepky, řezaná grafika, vizitky, tiskoviny a laserové gravírování na míru.">
+  <meta name="theme-color" content="#faf8f6">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Open Graph pro sdílení odkazu -->
+  <meta property="og:title" content="Claros Design – Grafika, tiskoviny a laserové gravírování">
+  <meta property="og:description" content="Zakázková grafická tvorba, samolepky, řezaná grafika a gravírování do dřeva, břidlice i dalších materiálů.">
+  <meta property="og:image" content="assets/logo-original.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Dvě sladěná písma s podporou české diakritiky -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== HLAVIČKA ==================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#uvod" class="brand-link" aria-label="Claros Design – zpět na začátek">
+        <img src="assets/logo-claros.png" alt="Claros Design" class="brand-logo" width="160" height="44">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Hlavní navigace">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#sluzby">Služby</a>
+        <a href="#postup">Jak to probíhá</a>
+        <a href="#podminky">Podmínky a autorská práva</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#kontakt" class="btn btn--primary btn--sm">Poptat zakázku</a>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Otevřít navigaci">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobilní menu -->
+  <nav id="mobile-nav" class="nav-mobile" aria-label="Mobilní navigace">
+    <a href="#portfolio">Portfolio</a>
+    <a href="#sluzby">Služby</a>
+    <a href="#postup">Jak zakázka probíhá</a>
+    <a href="#podminky">Podmínky a autorská práva</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="#kontakt" class="btn btn--primary">Nezávazně poptat zakázku</a>
+  </nav>
+
+  <main>
+
+    <!-- ==================== 1. ÚVOD ==================== -->
+    <section id="uvod" class="hero">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow">Grafika · Samolepky · Laserové gravírování</span>
+          <h1 class="hero__title">
+            Grafika a gravírování na míru – <em>od návrhu po hotový výrobek.</em>
+          </h1>
+          <p class="lead hero__lead">
+            V Claros Design navrhuji loga, vizitky, tiskoviny, samolepky i řezanou grafiku a gravíruji motivy či fotografie do dřeva, břidlice a dalších materiálů. Každá zakázka vzniká jednotlivě podle vašich rozměrů a představ.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#portfolio" class="btn btn--primary">Prohlédnout portfolio</a>
+            <a href="#kontakt" class="btn btn--outline">Napsat poptávku</a>
+          </div>
+
+          <div class="hero__meta">
+            <span>Zakázková tvorba na míru</span>
+            <span>Dodání obvykle 5–10 pracovních dnů</span>
+            <span>Kusové dárky i firemní série</span>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <div class="hero__frame">
+            <img
+              src="assets/hero-studio.jpg"
+              alt="Ukázka materiálů v ateliéru Claros Design – gravírovaný dub, břidlice a strukturovaný papír"
+              width="1152"
+              height="864"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption class="hero__caption">
+            <span>Přírodní materiály, přesný výřez a čistá typografie</span>
+            <span>Claros Design</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== 2. PORTFOLIO ==================== -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Ukázky tvorby</span>
+            <h2>Portfolio</h2>
+            <p>
+              Výběr prací z ateliéru – od gravírovaného dřeva a břidlice po řezané samolepky, svatební sady a tiskoviny. Kliknutím na fotografii zobrazíte detail.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrovat portfolio podle kategorie">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Vše</button>
+            <button type="button" class="filter-btn" data-filter="gravirovani" aria-pressed="false">Gravírování a dárky</button>
+            <button type="button" class="filter-btn" data-filter="grafika" aria-pressed="false">Grafika a tiskoviny</button>
+          </div>
+        </div>
+
+        <!-- Mřížka se naplní z app.js -->
+        <div id="portfolio-grid" class="portfolio-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SLUŽBY ==================== -->
+    <section id="sluzby" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Co tvořím</span>
+            <h2>Služby na zakázku</h2>
+            <p>
+              Od úpravy nebo vytvoření grafického návrhu až po finální fyzický produkt. Nemusíte řešit zvlášť grafika a výrobu.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item">
+            <div>
+              <span class="service-item__num">01</span>
+              <h3 class="service-item__title">Laserové gravírování</h3>
+              <p class="service-item__desc">
+                Precizní gravírování log, věnování, ilustrací i fotografií do přírodních i dárkových materiálů.
+              </p>
+              <ul class="service-item__list">
+                <li>Masivní dub, buk a překližka</li>
+                <li>Přírodní štípaná břidlice</li>
+                <li>Prkénka, podtácky, krabičky, plakety</li>
+                <li>Svatební dekorace a jmenovky</li>
+              </ul>
+            </div>
+            <a href="#kontakt" class="service-item__link" data-prefill-topic="Laserové gravírování">
+              Poptat gravírování <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="service-item">
+            <div>
+              <span class="service-item__num">02</span>
+              <h3 class="service-item__title">Samolepky a řezaná grafika</h3>
+              <p class="service-item__desc">
+                Tvarově řezané samolepky a plotrované fólie podle vašich přesných rozměrů a použití.
+              </p>
+              <ul class="service-item__list">
+                <li>Archové i jednotlivé samolepky</li>
+                <li>Řezané fólie na sklo, auta a výlohy</li>
+                <li>Štítky pro balení a řemeslné značky</li>
+                <li>Nápisy a polepy na míru</li>
+              </ul>
+            </div>
+            <a href="#kontakt" class="service-item__link" data-prefill-topic="Samolepky a řezaná grafika">
+              Poptat samolepky <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="service-item">
+            <div>
+              <span class="service-item__num">03</span>
+              <h3 class="service-item__title">Grafické práce a vektorizace</h3>
+              <p class="service-item__desc">
+                Návrh grafiky na míru, příprava motivů pro výrobu a převod vašich podkladů do čistých vektorů.
+              </p>
+              <ul class="service-item__list">
+                <li>Návrhy log a vizuálních prvků</li>
+                <li>Vektorizace předloh pro tisk a laser</li>
+                <li>Příprava fotografií ke gravírování</li>
+                <li>Až 2 kola úprav v ceně návrhu</li>
+              </ul>
+            </div>
+            <a href="#kontakt" class="service-item__link" data-prefill-topic="Grafika a logo">
+              Poptat grafiku <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="service-item">
+            <div>
+              <span class="service-item__num">04</span>
+              <h3 class="service-item__title">Vizitky a tiskoviny</h3>
+              <p class="service-item__desc">
+                Kompletní příprava a výroba tiskovin i personalizovaných dárků pro firmy a osobní příležitosti.
+              </p>
+              <ul class="service-item__list">
+                <li>Vizitky a věrnostní kartičky</li>
+                <li>Dárkové poukazy a certifikáty</li>
+                <li>Svatební oznámení a menu</li>
+                <li>Etikety a děkovné kartičky</li>
+              </ul>
+            </div>
+            <a href="#kontakt" class="service-item__link" data-prefill-topic="Vizitky a tiskoviny">
+              Poptat tiskoviny <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. JAK ZAKÁZKA PROBÍHÁ ==================== -->
+    <section id="postup" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Postup spolupráce</span>
+            <h2>Jak zakázka probíhá</h2>
+            <p>
+              Vše řešíme přehledně a osobně přes e-mail, aby výsledek přesně odpovídal zadání.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="process-step__num">01</div>
+            <h3>Poptávka a kalkulace</h3>
+            <p>
+              Přes formulář níže mi popíšete představu, přibližné rozměry a materiál. Ozvu se vám na e-mail a připravím předběžnou cenovou nabídku.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step__num">02</div>
+            <h3>Náhled a úpravy</h3>
+            <p>
+              Po odsouhlasení podkladů připravím grafický náhled. V ceně každého návrhu jsou zahrnuta až 2 kola připomínek.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step__num">03</div>
+            <h3>Výroba na míru</h3>
+            <p>
+              Po písemném schválení náhledu a případné záloze spouštím výrobu. Standardní doba zhotovení je 5–10 pracovních dnů.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step__num">04</div>
+            <h3>Bezpečné dodání</h3>
+            <p>
+              Hotové výrobky po úhradě pečlivě balím (s ohledem na křehkost skla, fólií a tiskovin) a odesílám zvoleným dopravcem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. OBCHODNÍ PODMÍNKY A AUTORSKÁ PRÁVA ==================== -->
+    <section id="podminky" class="section section--alt">
+      <div class="container legal-grid">
+        <div>
+          <span class="eyebrow">Pravidla objednávek</span>
+          <h2>Autorská práva a obchodní podmínky</h2>
+          <p class="lead section-lead">
+            Každá zakázka vzniká individuálně na míru. Aby byla spolupráce od začátku férová a jasná pro obě strany, řídí se všechny objednávky níže uvedenými pravidly.
+          </p>
+
+          <!-- Zvýrazněný souhrn autorských práv -->
+          <div class="copyright-card" id="autorska-prava">
+            <h3>Autorská práva a zdrojová data</h3>
+            <p>
+              Veškeré grafické návrhy, vektorové soubory, loga a tisková data vytvořená v Claros Design zůstávají <strong>duševním a autorským vlastnictvím zhotovitele</strong>.
+            </p>
+            <p>
+              Cílem zakázky je dodání hotového fyzického produktu (samolepek, tiskovin, gravírovaného výrobku apod.). <strong>Součástí zakázky není předání otevřených zdrojových dat</strong> (<code>.ai</code>, <code>.cdr</code>, <code>.eps</code> apod.), pokud není předem písemně sjednán a samostatně vyúčtován odkup autorských práv / licence.
+            </p>
+            <p>
+              Bez předchozího písemného souhlasu nesmí být grafické návrhy ani vektory předávány třetím stranám k dalšímu komerčnímu využití.
+            </p>
+          </div>
+
+          <div class="legal-facts">
+            <div class="legal-fact">
+              <span class="legal-fact__label">Úpravy v ceně</span>
+              <span class="legal-fact__value">Max. 2 kola připomínek</span>
+            </div>
+            <div class="legal-fact">
+              <span class="legal-fact__label">Doba výroby</span>
+              <span class="legal-fact__value">5–10 pracovních dnů</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kompletní obchodní podmínky v rozbalovacím seznamu -->
+        <div>
+          <div class="vop-accordion" aria-label="Všeobecné obchodní podmínky a pravidla objednávek">
+
+            <details class="vop-item" id="vop-1">
+              <summary>1. Úvodní ustanovení a souhlas s podmínkami</summary>
+              <div class="vop-item__content">
+                <ol>
+                  <li>Tyto obchodní podmínky platí pro všechny objednávky, grafické práce, výrobu samolepek, řezané grafiky, tiskovin, gravírování a personalizované produkty, které si u mě objednáte.</li>
+                  <li>Odesláním objednávky, schválením grafického náhledu nebo zaplacením zálohy/faktury automaticky vyjadřujete souhlas s těmito pravidly a podmínkami.</li>
+                  <li>Každá zakázka/objednávka se tvoří na míru podle vašich požadavků, proto je důležité si předem odsouhlasit veškeré podklady, rozměry a texty.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="vop-item" id="vop-2">
+              <summary>2. Grafické práce, vektorizace a úpravy</summary>
+              <div class="vop-item__content">
+                <ol>
+                  <li><strong>Podklady:</strong> Nesete plnou odpovědnost za správnost dodaných podkladů (texty, rozměry, loga…). Neodpovídám za chyby v datech, která jste mi písemně schválili.</li>
+                  <li><strong>Kola úprav v ceně:</strong> V ceně každého grafického návrhu či vektorizace jsou maximálně 2 kola úprav (připomínek k již hotovému návrhu).</li>
+                  <li><strong>Vícepráce a změny:</strong> Jakékoliv další úpravy nad rámec 2 bezplatných kol, změny zadání v průběhu práce nebo kompletní předělávání konceptu na základě nových požadavků jsou považovány za vícepráce. Tyto vícepráce jsou účtovány dle dohodnuté hodinové sazby.</li>
+                  <li><strong>Časová náročnost:</strong> Pokud v průběhu zakázky opakovaně měníte své požadavky a práce se tím prodlužuje, vyhrazuji si právo účtovat čas strávený nad těmito dodatečnými úpravami.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="vop-item" id="vop-3">
+              <summary>3. Ceny a platební podmínky</summary>
+              <div class="vop-item__content">
+                <ol>
+                  <li><strong>Cenová nabídka:</strong> Ceny v předběžné kalkulaci vycházejí z vámi zadaných rozměrů a parametrů. Pokud se v průběhu objednávky změní rozměry (např. zvětšení prvků) nebo celkový rozsah práce, cena se adekvátně upraví.</li>
+                  <li><strong>Zálohy:</strong> Jsem oprávněna požadovat před zahájením prací (zejména grafických prací na míru a nových zákazníků) zálohu ve výši až 100 % z celkové ceny zakázky.</li>
+                  <li><strong>Splatnost:</strong> Hotová objednávka je expedována nebo předána až po úplné úhradě celkové částky (pokud není písemně dohodnuto jinak).</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="vop-item" id="vop-4">
+              <summary>4. Doba výroby, dodání a doprava</summary>
+              <div class="vop-item__content">
+                <ol>
+                  <li><strong>Doba výroby:</strong> Standardní doba výroby je obvykle 5–10 pracovních dnů od chvíle, kdy písemně schválíte finální grafický náhled a dojde k úhradě případné zálohy.</li>
+                  <li><strong>Posun termínu:</strong> Termín výroby se může prodloužit v případě, že v průběhu procesu opakovaně měníte své požadavky (každá nová změna posouvá termín dokončení).</li>
+                  <li><strong>Odpovědnost za dopravu a poškození kurýrem:</strong> Zboží balím pečlivě a bezpečně (s ohledem na křehkost skla, řezaných fólií a tiskovin) do vhodných obalů či tubusů. Okamžikem předání balíku dopravci (Česká pošta, Zásilkovna apod.) přebírá plnou odpovědnost za přepravu kurýrní služba. Pokud dorazí zásilka poškozená (např. zmačkané fólie vinou přepravy), jste povinni sepsat reklamaci přímo s dopravcem (na pobočce pošty / u doručovatele) a pořídit fotodokumentaci poškozeného obalu i obsahu. Na škody způsobené přepravcem se moje záruka nevztahuje.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="vop-item" id="vop-5">
+              <summary>5. Reklamace a storno objednávky</summary>
+              <div class="vop-item__content">
+                <ol>
+                  <li><strong>Výrobní vady:</strong> Případné výrobní vady je nutné hlásit bez zbytečného odkladu po převzetí zásilky. Na poškození vzniklá nesprávnou nebo neodbornou aplikací samolepek ze strany zákazníka se reklamace nevztahuje.</li>
+                  <li><strong>Storno objednávky:</strong> Pokud objednávku zrušíte v průběhu její realizace (např. v době, kdy již probíhají grafické práce nebo je hotový výřez), jste povinni uhradit již odvedenou práci a náklady za již spotřebovaný materiál.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="vop-item" id="vop-6" open>
+              <summary>6. Autorská práva, prezentace výrobků a ochrana osobních údajů</summary>
+              <div class="vop-item__content">
+                <ol>
+                  <li><strong>Autorská práva a tisková data:</strong> Všechny grafické návrhy, vektorové soubory, loga a tisková data vytvořená zhotovitelem zůstávají jeho duševním a autorským vlastnictvím. Cílem grafických prací v rámci zakázky je dodání hotového fyzického produktu (samolepek, tiskovin apod.). Součástí zakázky <strong>NENÍ</strong> předání zdrojových otevřených dat (vektorových souborů .ai, .cdr, .eps apod.), pokud to nebylo předem písemně sjednáno a samostatně vyúčtováno jako odkup autorských práv/licence. Zákazník nesmí bez předchozího písemného souhlasu předávat grafické návrhy a vektory třetím stranám k dalšímu komerčnímu využití.</li>
+                  <li><strong>Prezentace prací:</strong> Vyhrazuji si právo použít fotografie a ukázky hotové zakázky pro prezentaci své tvorby (portfolio, webové stránky, sociální sítě), pokud si to zákazník předem písemně nepřeje jinak.</li>
+                  <li><strong>Ochrana osobních údajů (GDPR):</strong> Vaše osobní údaje (jméno, adresa, e-mail, telefon) zpracovávám výhradně za účelem vyřízení objednávky, vystavení faktury a doručení zásilky. Údaje neposkytuji třetím stranám s výjimkou dopravce a účetní.</li>
+                </ol>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. KONTAKT A POPTÁVKA ==================== -->
+    <section id="kontakt" class="section">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Kontakt</span>
+          <h2>Napište mi svou představu</h2>
+          <p class="lead section-lead">
+            Vyplňte krátký poptávkový formulář – zpráva dorazí přímo na můj e-mail a ozvu se vám zpět, abychom doladili detaily, případné podklady a cenu.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-row">
+              <div class="contact-row__main">
+                <div class="contact-row__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-row__label">E-mail</span>
+                  <span id="company-email-display" class="contact-row__value">claros.design@seznam.cz</span>
+                </div>
+              </div>
+              <button type="button" id="copy-email-btn" class="copy-btn">Kopírovat</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row__main">
+                <div class="contact-row__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-row__label">Instagram</span>
+                  <a href="https://www.instagram.com/claros.design/" target="_blank" rel="noopener noreferrer" class="contact-row__value contact-row__value--link">@claros.design</a>
+                </div>
+              </div>
+              <span class="contact-row__hint">Aktuální tvorba</span>
+            </div>
+          </div>
+
+          <p class="contact-note">
+            Máte vlastní fotografii ke gravírování, náčrtek nebo obrázek pro inspiraci? Přiložte jej přímo v poptávkovém formuláři (JPG, PNG nebo WebP do 5 MB), případně si další podklady pošleme v navazujícím e-mailu.
+          </p>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-card__title">Nezávazná poptávka</h3>
+          <p class="form-card__sub">Odpovídám obvykle do 1–2 pracovních dnů.</p>
+
+          <form id="inquiry-form" novalidate>
+            <!-- Skryté ochranné pole proti robotům -->
+            <input type="text" name="website" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-group">
+              <span class="form-label">O co máte zájem?</span>
+              <div class="topic-pills" role="group" aria-label="Typ zakázky">
+                <button type="button" class="topic-pill is-selected" data-topic="Laserové gravírování" aria-pressed="true">Gravírování</button>
+                <button type="button" class="topic-pill" data-topic="Samolepky a řezaná grafika" aria-pressed="false">Samolepky a fólie</button>
+                <button type="button" class="topic-pill" data-topic="Grafika a logo" aria-pressed="false">Grafika a logo</button>
+                <button type="button" class="topic-pill" data-topic="Vizitky a tiskoviny" aria-pressed="false">Vizitky a tiskoviny</button>
+                <button type="button" class="topic-pill" data-topic="Osobní dárky" aria-pressed="false">Osobní dárky</button>
+              </div>
+              <input type="hidden" id="field-topic" name="topic" value="Laserové gravírování">
+            </div>
+
+            <div class="form-row-2 form-group">
+              <div>
+                <label for="field-name" class="form-label">Vaše jméno *</label>
+                <input type="text" id="field-name" name="name" class="form-input" required maxlength="100" autocomplete="name" placeholder="Např. Petra Nováková">
+              </div>
+              <div>
+                <label for="field-email" class="form-label">Váš e-mail *</label>
+                <input type="email" id="field-email" name="email" class="form-input" required maxlength="120" autocomplete="email" placeholder="vas@email.cz">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="form-label-row">
+                <label for="field-message" class="form-label">Co byste rádi vytvořili? *</label>
+                <span id="message-counter" class="form-counter">0 / 2000</span>
+              </div>
+              <textarea id="field-message" name="message" class="form-textarea" required maxlength="2000" placeholder="Napište prosím stručně svou představu – typ produktu, materiál, přibližné rozměry, počet kusů nebo požadovaný termín…"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="field-file" class="form-label">Přiložit vlastní obrázek nebo skicu (nepovinné)</label>
+              <div id="upload-dropzone" class="upload-dropzone">
+                <input type="file" id="field-file" name="attachment" class="upload-input" accept="image/jpeg,image/png,image/webp">
+                <div class="upload-dropzone__content">
+                  <div class="upload-dropzone__icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                      <polyline points="17 8 12 3 7 8"/>
+                      <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                  </div>
+                  <span class="upload-dropzone__title">Klikněte nebo sem přetáhněte obrázek</span>
+                  <span class="upload-dropzone__hint">JPG, PNG nebo WebP, max. 5 MB. Obrázek je před odesláním automaticky ověřen a zbaven metadat.</span>
+                </div>
+              </div>
+
+              <div id="upload-preview" class="upload-preview is-hidden" aria-live="polite">
+                <div class="upload-preview__info">
+                  <img id="upload-thumb" class="upload-preview__thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Náhled vybraného obrázku">
+                  <div class="upload-preview__text">
+                    <span id="upload-filename" class="upload-preview__name"></span>
+                    <span id="upload-meta" class="upload-preview__meta"></span>
+                  </div>
+                </div>
+                <button type="button" id="upload-remove" class="copy-btn upload-remove">Odebrat</button>
+              </div>
+            </div>
+
+            <div id="form-error" class="form-alert form-alert--error is-hidden" role="alert"></div>
+
+            <button type="submit" id="form-submit-btn" class="btn btn--primary btn--full">
+              Odeslat poptávku
+            </button>
+
+            <p class="form-security-note">
+              Formulář je chráněn proti spamu, podvržení požadavku i škodlivým souborům.
+            </p>
+
+            <p class="form-consent">
+              Odesláním poptávky berete na vědomí zpracování zadaných údajů výhradně za účelem vyřízení vašeho dotazu dle <a href="#podminky" data-open-legal="vop-6">zásad ochrany osobních údajů (GDPR)</a> a <a href="#podminky">obchodních podmínek</a>.
+            </p>
+          </form>
+
+          <!-- Potvrzení po odeslání -->
+          <div id="form-success" class="form-success is-hidden" role="status" aria-live="polite">
+            <div class="form-success__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3>Děkuji za zprávu</h3>
+            <p id="form-success-text"></p>
+            <div class="form-success__actions">
+              <a id="form-mailto-fallback" href="#" class="btn btn--primary btn--sm is-hidden">Otevřít v e-mailu</a>
+              <button type="button" id="form-reset-btn" class="btn btn--outline btn--sm">Poslat další dotaz</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== PATIČKA ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo-claros.png" alt="Claros Design" width="130" height="36">
+          <p>Grafický design, samolepky, řezaná grafika, tiskoviny a laserové gravírování.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Odkazy v patičce">
+          <a href="#portfolio">Portfolio</a>
+          <a href="#sluzby">Služby</a>
+          <a href="#podminky">Obchodní podmínky</a>
+          <a href="#autorska-prava" data-open-legal="vop-6">Autorská práva a GDPR</a>
+          <a href="https://www.instagram.com/claros.design/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Claros Design. Všechna práva vyhrazena.</span>
+        <span class="footer-copyright-notice">
+          Veškeré grafické návrhy, vektorové soubory, fotografie a prezentovaná tvorba jsou chráněny autorským právem a nesmí být bez předchozího písemného souhlasu kopírovány ani komerčně využívány.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODÁLNÍ NÁHLED PORTFOLIA ==================== -->
+  <div id="lightbox" class="lightbox is-hidden" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lightbox__dialog">
+      <button type="button" id="lb-close" class="lightbox__close" aria-label="Zavřít detail">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="lightbox__media">
+        <img id="lb-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+        <button type="button" id="lb-prev" class="lightbox__nav lightbox__nav--prev" aria-label="Předchozí ukázka">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"/>
+          </svg>
+        </button>
+        <button type="button" id="lb-next" class="lightbox__nav lightbox__nav--next" aria-label="Další ukázka">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox__body">
+        <div>
+          <span id="lb-category" class="eyebrow lightbox__eyebrow"></span>
+          <h3 id="lb-title" class="lightbox__title"></h3>
+          <p id="lb-desc" class="lightbox__desc"></p>
+
+          <div class="lightbox__specs">
+            <div>
+              <span class="lightbox__spec-label">Materiál</span>
+              <span id="lb-material" class="lightbox__spec-val"></span>
+            </div>
+            <div>
+              <span class="lightbox__spec-label">Technika</span>
+              <span id="lb-technique" class="lightbox__spec-val"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lightbox__actions">
+          <button type="button" id="lb-inquire" class="btn btn--primary btn--full">
+            Poptat podobnou zakázku
+          </button>
+          <a id="lb-ig-link" href="https://www.instagram.com/claros.design/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full">
+            Zobrazit příspěvek na Instagramu
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
